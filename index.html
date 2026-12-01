@@ -3,57 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Денис Шуляк, руководитель отдела маркетинга. Кейсы по digital-маркетингу, управлению командами и аналитике.">
-  <meta name="theme-color" content="#25262d">
-  <title>Денис Шуляк — портфолио</title>
-  <link rel="stylesheet" href="style.css?v=archive1">
-  <script src="motion.js?v=archive1" defer></script>
+  <title>Шаблон портфолио</title>
+  <link rel="stylesheet" href="style.css?v=folders1">
+  <script defer src="motion.js?v=folders1"></script>
 </head>
 <body>
-  <header class="shell header">
-    <a class="brand" href="#top">Денис Шуляк</a>
-    <nav aria-label="Разделы"><a href="#work">Кейсы</a><a href="#about">Обо мне</a></nav>
-    <a class="status" href="https://t.me/denshulyak">Telegram ↗</a>
+  <header class="bar">
+    <a class="brand" href="#top">Имя Фамилия</a>
+    <a href="#work">Проекты</a>
+    <a class="contact-link" href="#contact">Контакты <span aria-hidden="true">↗</span></a>
   </header>
-  <main class="shell" id="top">
+  <main id="top">
     <section class="hero" aria-labelledby="headline">
-      <p class="meta">Руководитель отдела маркетинга · Санкт-Петербург</p>
-      <h1 id="headline"><span>Маркетинг</span><span>в цифрах<span class="period">.</span></span></h1>
-      <p class="intro">Развиваю команды, управляю рекламой и строю аналитику, которая связывает маркетинг с продажами и прибылью.</p>
-    </section>
-    <section id="work" aria-labelledby="work-title">
-      <div class="section-head"><h2 id="work-title">Избранные кейсы</h2><span class="meta">2018 — н. в.</span></div>
-      <div class="projects">
-        <details class="project" id="haunds">
-          <summary><span class="meta period-label">С 2025</span><span class="project-info"><span class="project-title">Haunds</span><span class="description">Управление маркетингом сети из 160 фитнес-клубов.</span><span class="tag">Управление проектом · Команда · Power BI</span></span><span class="metric">8 → 3 ч</span><span class="expand" aria-hidden="true"></span></summary>
-          <div class="case"><h3>От разрозненных задач к недельным спринтам</h3><p>Собрал команду контекстологов и таргетологов с нуля, внедрил бэклог, спринты и приоритизацию в YouGile. Четырёхуровневая система грейдов помогла сократить время базовой задачи с 8 до 3 часов.</p><p>Настроил независимую проверку кампаний по CPL, бюджету и статусам. Автоматизировал регулярную отчётность в Power BI и Google Sheets. AI-агент экономил команде около трёх часов в неделю.</p></div>
-        </details>
-        <details class="project" id="okna">
-          <summary><span class="meta period-label">2024–2025</span><span class="project-info"><span class="project-title">Окна Петербурга</span><span class="description">Развитие digital-отдела и оптимизация бюджета.</span><span class="tag">Digital-стратегия · SMM · KPI</span></span><span class="metric">≈1 млн ₽</span><span class="expand" aria-hidden="true"></span></summary>
-          <div class="case"><h3>Экономия бюджета и рост охвата</h3><p>За полгода сэкономил около миллиона рублей маркетингового бюджета при стабильной рентабельности. Ввёл KPI для команды и подрядчиков, запустил SMM-отдел с нуля и увеличил охват аккаунта на 298%.</p><p>Добавил канал коммуникации на сайте. Конверсия выросла на 1,2%, чистая прибыль ресурса — на 5%.</p></div>
-        </details>
-        <details class="project" id="it-agency">
-          <summary><span class="meta period-label">2023–2024</span><span class="project-info"><span class="project-title">IT-Agency</span><span class="description">Сквозная аналитика и стратегия для ключевого клиента.</span><span class="tag">Power BI · Yandex Cloud · Performance</span></span><span class="metric">KPI продаж</span><span class="expand" aria-hidden="true"></span></summary>
-          <div class="case"><h3>Управление рекламой с опорой на прибыль</h3><p>Построил аналитику до уровня прибыли в Power BI и Yandex Cloud. Планировал бюджет с учётом сезонности и конкуренции, регулярно выполнял цели по продажам и удерживал CPL в заданных рамках.</p></div>
-        </details>
-        <details class="project" id="adaurum">
-          <summary><span class="meta period-label">2019–2020</span><span class="project-info"><span class="project-title">Адаурум</span><span class="description">Запуск дилерского центра Hyundai в Мурманске.</span><span class="tag">Яндекс.Директ · Лидогенерация</span></span><span class="metric">68 авто</span><span class="expand" aria-hidden="true"></span></summary>
-          <div class="case"><h3>68 автомобилей за два месяца</h3><p>Запустил рекламу нового дилера с нуля. За два месяца Яндекс.Директ привёл продажи 68 автомобилей при CPL 546 ₽.</p><p>В другом проекте, для доставки воды, провёл аудит и перестроил рекламные кампании. Стоимость лида снизилась более чем на 50%.</p></div>
-        </details>
-        <details class="project" id="kovcheg">
-          <summary><span class="meta period-label">2018–2021</span><span class="project-info"><span class="project-title">Ковчег</span><span class="description">Связал digital-каналы с продажами в CRM.</span><span class="tag">Битрикс24 · SEO · WordPress</span></span><span class="metric">ROI по каналам</span><span class="expand" aria-hidden="true"></span></summary>
-          <div class="case"><h3>Сквозная аналитика с нуля</h3><p>Объединил данные контекстной рекламы, SEO, SMM и сайтов. Настроил автоматическую передачу лидов и транзакций в Битрикс24, чтобы отслеживать отдачу от каждого канала.</p></div>
-        </details>
+      <h1 id="headline">Делаю смысл.</h1>
+      <div class="intro">
+        <a href="#work">Избранные работы <span aria-hidden="true">↓</span></a>
+        <p>Короткое вступление о вашей работе, подходе и проектах.</p>
       </div>
     </section>
-    <section id="about" aria-labelledby="about-title">
-      <div class="section-head"><h2 id="about-title">Обо мне</h2></div>
-      <div class="bio">
-        <p>Я Денис Шуляк. Помогаю компаниям выстраивать digital-маркетинг как управляемый процесс — от задач команды до измерения результата.</p>
-        <div><h3 class="meta">Компетенции</h3><p>Управление командами и подрядчиками, контекстная и таргетированная реклама, SEO, SMM, Power BI и автоматизация отчётности.</p><h3 class="meta">Образование</h3><p>Экономика, Санкт-Петербургский государственный инженерно-экономический университет. Дополнительное обучение по SEO.</p></div>
-      </div>
+    <!-- Замените названия, обложки и тексты внутри папок своими материалами. -->
+    <section class="stack" id="work" aria-label="Избранные работы">
+      <details class="folder" id="project-one">
+        <summary><span>Первый проект</span></summary>
+        <div class="sheet">
+          <div class="cover cover-one" aria-hidden="true"><div class="orb"></div><div class="orb small"></div></div>
+          <div class="caption"><h2>Первый проект</h2><p>Здесь появятся задача, ваша роль и результат проекта.</p></div>
+        </div>
+      </details>
+      <details class="folder" id="project-two">
+        <summary><span>Второй проект</span></summary>
+        <div class="sheet">
+          <div class="cover cover-two" aria-hidden="true"><div class="ribbon"></div><div class="ribbon"></div><div class="ribbon"></div></div>
+          <div class="caption"><h2>Второй проект</h2><p>Добавьте краткое описание процесса и подхода.</p></div>
+        </div>
+      </details>
+      <details class="folder" id="project-three">
+        <summary><span>Третий проект</span></summary>
+        <div class="sheet">
+          <div class="cover cover-three" aria-hidden="true"><div class="steps"></div></div>
+          <div class="caption"><h2>Третий проект</h2><p>Добавьте материалы проекта и итоговые показатели.</p></div>
+        </div>
+      </details>
+    </section>
+    <section class="profile" id="contact">
+      <h2>Обо мне и контакты</h2>
+      <p>Здесь можно добавить короткую биографию и ссылки для связи.</p>
+      <a href="#top">Наверх ↑</a>
     </section>
   </main>
-  <footer class="shell footer"><span>Денис Шуляк</span><a href="https://t.me/denshulyak">@denshulyak ↗</a><a href="#top">Наверх ↑</a></footer>
 </body>
 </html>

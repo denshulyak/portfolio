@@ -1,9 +1,15 @@
-const projects = [...document.querySelectorAll('.project')];
+const folders = [...document.querySelectorAll('.folder')];
 
-function openLinkedCase() {
-  const project = projects.find(item => '#' + item.id === location.hash);
-  if (project) project.open = true;
+folders.forEach(folder => {
+  folder.addEventListener('toggle', () => {
+    if (folder.open) folders.filter(other => other !== folder).forEach(other => { other.open = false; });
+  });
+});
+
+function openLinkedFolder() {
+  const match = folders.find(folder => '#' + folder.id === location.hash);
+  if (match) match.open = true;
 }
 
-window.addEventListener('hashchange', openLinkedCase);
-openLinkedCase();
+window.addEventListener('hashchange', openLinkedFolder);
+openLinkedFolder();
