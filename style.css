@@ -163,3 +163,40 @@ h1, h2, p { margin: 0; }
   .folder:nth-child(2) { --bend: 7deg; }
   .folder:nth-child(3) { --bend: 5deg; }
 }
+
+.folder summary span { pointer-events: auto; }
+.folder .caption { visibility: hidden; }
+.gallery {
+  width: min(1120px, calc(100% - 2 * var(--gutter)));
+  max-width: none;
+  max-height: calc(100% - 2 * var(--gutter));
+  padding: clamp(18px, 3.2vw, 44px);
+  border: 1px solid var(--edge);
+  border-radius: clamp(20px, 3vw, 38px);
+  background: var(--paper);
+  color: var(--ink);
+  overscroll-behavior: contain;
+}
+.gallery[open] { animation: unfold .4s cubic-bezier(.2,.8,.2,1) both; }
+.gallery::backdrop { background: #1919158c; }
+.gallery-bar, .gallery-nav, .contact-status { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.gallery-bar { margin-bottom: 14px; }
+.gallery-index, .contact-status { font: .85rem ui-monospace, monospace; }
+.gallery h2 { font-size: clamp(2.2rem, 7vw, 5rem); letter-spacing: -.075em; line-height: 1; margin-bottom: 18px; }
+.gallery .cover { min-height: clamp(190px, 35vw, 460px); }
+.gallery-description { margin-top: 16px; }
+.gallery-nav { margin-top: 18px; }
+.gallery button, .copy-email {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  background: #faf8f1;
+  border: 1px solid var(--edge);
+  border-radius: 999px;
+  padding: 8px 13px;
+}
+.gallery button:hover, .copy-email:hover { background: white; }
+.contact-status { margin-block: 14px; border-block: 1px solid var(--edge); padding-block: 12px; }
+.contact-email:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; }
+.contact-email a { overflow-wrap: anywhere; }
+body:has(dialog[open]) { overflow: hidden; }

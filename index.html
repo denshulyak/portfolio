@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Portfolio template</title>
-  <link rel="stylesheet" href="style.css?v=folders2">
-  <script defer src="motion.js?v=folders2"></script>
+  <link rel="stylesheet" href="style.css?v=gallery3">
+  <script defer src="motion.js?v=gallery3"></script>
 </head>
 <body>
   <header class="bar">
@@ -52,14 +52,33 @@
       <a href="#top">Back to top ↑</a>
     </section>
   </main>
+  <dialog class="gallery" aria-labelledby="gallery-title">
+    <div class="gallery-bar">
+      <p class="gallery-index"></p>
+      <form method="dialog"><button class="gallery-close" type="submit">Close gallery <span aria-hidden="true">×</span></button></form>
+    </div>
+    <h2 id="gallery-title"></h2>
+    <div class="gallery-cover"></div>
+    <p class="gallery-description"></p>
+    <div class="gallery-nav">
+      <button type="button" class="gallery-prev">← Previous</button>
+      <button type="button" class="gallery-next">Next →</button>
+    </div>
+  </dialog>
   <dialog class="contact-panel" id="contact-panel" aria-labelledby="contact-title">
     <form method="dialog"><button class="close-contact" type="submit" aria-label="Close contact panel">×</button></form>
     <h2 id="contact-title">Let’s talk.</h2>
+    <div class="contact-status"><span>Availability on request</span><time data-clock></time></div>
     <p>Book an introductory call to discuss a project.</p>
     <!-- Add the public booking URL to data-booking-url. -->
     <a class="booking" data-booking-url="" hidden>Book an intro call ↗</a>
     <span class="booking unavailable" aria-disabled="true">Book an intro call ↗</span>
     <p class="booking-note">Booking link not configured.</p>
+    <!-- Add the public email address to data-contact-email. -->
+    <div class="contact-email" data-contact-email="" hidden>
+      <a></a><button type="button" class="copy-email">Copy email</button>
+      <span class="copy-status" role="status"></span>
+    </div>
   </dialog>
 </body>
 </html>
