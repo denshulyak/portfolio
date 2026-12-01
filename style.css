@@ -56,14 +56,11 @@ dialog{background:var(--paper);color:var(--ink);border:1px solid #e3dbcd;border-
 .clients { display: grid; grid-template-columns: minmax(100px, 1fr) minmax(120px, 1.05fr) minmax(0, 3.8fr); gap: 18px; align-items: center; padding: 9px 14px; border: 2px solid var(--yellow); border-radius: 20px; margin-bottom: clamp(16px, 2vw, 26px); }
 .clients h2 img { display: block; width: 100%; max-width: 151px; height: auto; }
 .clients > p { padding-left: 14px; border-left: 1px solid var(--line); font-size: .79rem; }
-.client-list { display: grid; grid-template-columns: 1fr 1.35fr .82fr 1fr 1.12fr .78fr; list-style: none; padding: 0; gap: 6px; }
+.client-list { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); list-style: none; padding: 0; gap: 6px; }
 .client-list li { display: grid; place-items: center; min-width: 0; min-height: clamp(42px, 5.7vw, 70px); background: var(--warm); border-radius: 13px; font-size: .76rem; font-weight: 750; white-space: nowrap; padding: 5px; }
 .client-logo { display: block; width: 94%; max-width: var(--logo-width); aspect-ratio: var(--logo-ratio); background: url('client-logos.webp') no-repeat; background-size: var(--logo-size) 100%; background-position: var(--logo-x) 0; mix-blend-mode: multiply; }
 .xfit { --logo-width: 60px; --logo-ratio: 60/41; --logo-size: 803.33%; --logo-x: 0%; }
-.rostelecom { --logo-width: 99px; --logo-ratio: 99/41; --logo-size: 486.87%; --logo-x: 24.28%; }
-.vk { --logo-width: 41px; --logo-ratio: 41/41; --logo-size: 1175.61%; --logo-x: 50.34%; }
-.karcher { --logo-width: 72px; --logo-ratio: 72/41; --logo-size: 669.44%; --logo-x: 72.44%; }
-.skillbox { --logo-width: 90px; --logo-ratio: 90/41; --logo-size: 535.56%; --logo-x: 100%; }
+.client-list img { display: block; width: 92%; height: 38px; object-fit: contain; }
 @media (max-width: 800px) {
   .clients { grid-template-columns: auto 1fr; gap: 8px 14px; }
   .client-list { grid-column: 1/-1; }
