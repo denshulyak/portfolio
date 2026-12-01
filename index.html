@@ -1,84 +1,88 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portfolio template</title>
-  <link rel="stylesheet" href="style.css?v=gallery3">
-  <script defer src="motion.js?v=gallery3"></script>
+  <meta name="description" content="Денис Шуляк — маркетинг, стратегия и рост.">
+  <title>Денис Шуляк — маркетолог</title>
+  <link rel="stylesheet" href="style.css?v=portfolio2026">
+  <script src="motion.js?v=portfolio2026" defer></script>
 </head>
 <body>
-  <header class="bar">
-    <a class="brand" href="#top">Your Name</a>
-    <a class="work-link" href="#work">Selected work</a>
-    <span class="clock"><time data-clock data-zone="Europe/Helsinki">--:--</time> Helsinki</span>
-    <button class="contact-link" type="button" aria-haspopup="dialog">Contact <span aria-hidden="true">✦</span></button>
+  <header class="top wrap">
+    <a class="wordmark underline" href="#top">Денис Шуляк</a>
+    <span class="tagline">Маркетинг · Стратегия · Рост</span>
+    <nav aria-label="Навигация"><a href="#about">Обо мне</a><a href="#experience">Опыт</a><a href="#cases">Кейсы</a><a href="#reviews">Отзывы</a><a href="#blog">Блог</a><a href="#contacts">Контакты</a></nav>
+    <button class="button resume" type="button">Скачать резюме <span aria-hidden="true">↓</span></button>
   </header>
-  <main id="top">
-    <section class="hero" aria-labelledby="headline">
-      <h1 id="headline">Make it matter.</h1>
-      <div class="intro">
-        <a href="#work">Selected work <span aria-hidden="true">↓</span></a>
-        <p>Introduce yourself, your approach, and the work you want people to see.</p>
+  <main class="wrap" id="top">
+    <section class="hero" aria-labelledby="name">
+      <div class="hero-left">
+        <div class="hero-copy">
+          <h1 id="name" class="art headline"><span class="sr-only">Денис Шуляк — маркетолог</span></h1>
+          <p>Помогаю бизнесу расти с помощью маркетинга, данных и сильного <span class="underline">продукта.</span></p>
+        </div>
+        <ul class="chips"><li>Стратегия</li><li>Performance</li><li>Аналитика</li><li>Команды</li></ul>
+      </div>
+      <div class="art portrait" role="img" aria-label="Чёрно-белый портрет Дениса Шуляка"></div>
+    </section>
+    <section class="stats" aria-label="Результаты">
+      <div><strong>7 лет</strong><span>в маркетинге</span></div>
+      <div><strong>20+</strong><span>проектов в среднем<br>и крупном бизнесе</span></div>
+      <div><strong>+37%</strong><span>к обороту<br>(за счёт роста CR)</span></div>
+      <div><strong>≈ 1 млн ₽</strong><span>экономии бюджета<br>за 6 мес.</span></div>
+      <div><strong>+298%</strong><span>рост охватов<br>в SMM</span></div>
+    </section>
+    <div class="overview">
+      <section id="about">
+        <h2 class="art about-label"><span class="sr-only">Обо мне</span></h2>
+        <p>Маркетолог и руководитель проектов с 7-летним опытом. Строю маркетинг системно: от стратегии и аналитики до запуска и управления командой. Работаю на стыке маркетинга, продукта и бизнеса — с фокусом на результат.</p>
+        <ul class="facts"><li><span aria-hidden="true">♧</span> Санкт-Петербург</li><li><span aria-hidden="true">▱</span> Формат работы: удалённо</li><li><span aria-hidden="true">◎</span> Открыт к проектам и full-time</li></ul>
+        <button class="button" type="button" data-detail="about">Подробнее обо мне <span aria-hidden="true">→</span></button>
+      </section>
+      <section id="experience">
+        <h2>Опыт и экспертиза</h2>
+        <div class="skills">
+          <article><span class="art icon icon-strategy" aria-hidden="true"></span><div><h3>Стратегия и рост</h3><p>Аудит, позиционирование, go-to-market, юнит-экономика</p></div></article>
+          <article><span class="art icon icon-performance" aria-hidden="true"></span><div><h3>Performance-маркетинг</h3><p>Яндекс Директ, таргет, ретаргет, A/B-тесты, оптимизация CPA/CPL</p></div></article>
+          <article><span class="art icon icon-team" aria-hidden="true"></span><div><h3>Управление проектами</h3><p>Планирование, спринты, ресурсы, подрядчики, контроль план-факт</p></div></article>
+          <article><span class="art icon icon-data" aria-hidden="true"></span><div><h3>Аналитика и данные</h3><p>Power BI, Looker Studio, сквозная аналитика, LTV/CAC, ROI/ROMI</p></div></article>
+        </div>
+      </section>
+    </div>
+    <section id="cases">
+      <div class="section-head"><h2 class="underline">Кейсы</h2><button class="plain" data-detail="cases">Все кейсы ↗</button></div>
+      <div class="case-grid">
+        <article class="card"><div class="art case-photo photo-gym" role="img" aria-label="Интерьер фитнес-клуба"></div><div class="card-copy"><h3>CR в продажу &gt; 40%</h3><p>Снизили CPL/CPO, наладили процессы и контроль качества кампаний.</p><button class="round" data-detail="gym" aria-label="Открыть кейс фитнес-сети">→</button></div></article>
+        <article class="card"><div class="art case-photo photo-sim" role="img" aria-label="SaaS и Telecom"></div><div class="card-copy"><h3>Рост бюджета ×4</h3><p>Разработка стратегии, медиаплана и воронки по каналам.</p><button class="round" data-detail="saas" aria-label="Открыть кейс SaaS и Telecom">→</button></div></article>
+        <article class="card"><div class="art case-photo photo-mining" role="img" aria-label="Майнинг-пул K8X"></div><div class="card-copy"><h3>Запуск и развитие маркетинга</h3><p>Стратегия, контент, PR, подрядчики, аналитика и рост узнаваемости.</p><button class="round" data-detail="mining" aria-label="Открыть кейс K8X">→</button></div></article>
       </div>
     </section>
-    <!-- Replace the titles, covers, and case notes with your own work. -->
-    <section class="stack" id="work" aria-label="Selected work">
-      <details class="folder" id="project-one">
-        <summary><span>Project One</span></summary>
-        <div class="sheet">
-          <div class="cover cover-one" aria-hidden="true"><div class="orb"></div><div class="orb small"></div></div>
-          <div class="caption"><h2>Project One</h2><p>Add the brief, your role, and the outcome.</p></div>
+    <div class="editorial">
+      <section id="reviews">
+        <h2>Отзывы</h2>
+        <figure class="review"><span class="quote" aria-hidden="true">“</span><blockquote>«Денис быстро разобрался в задаче, выстроил процессы и дал понятный план работ. Результат — рост заявок и снижение стоимости привлечения.»</blockquote><figcaption><span class="art avatar" aria-hidden="true"></span><span>Руководитель маркетинга<br>сеть фитнес-клубов</span></figcaption></figure>
+        <div class="review-nav" aria-label="Один отзыв"><button disabled aria-label="Предыдущий отзыв">←</button><button disabled aria-label="Следующий отзыв">→</button></div>
+      </section>
+      <section id="blog">
+        <div class="section-head"><div><h2>Блог и контент <span class="spark" aria-hidden="true">╱</span></h2><p>Делюсь практикой в маркетинге, разбираю кейсы<br>и показываю рабочие инструменты.</p></div><button class="outline" type="button" data-detail="instagram">◎ Смотреть в Instagram ↗</button></div>
+        <div class="blog-grid">
+          <button class="art video video-one" data-detail="video1" aria-label="Как снизить стоимость лида?"></button>
+          <button class="art video video-two" data-detail="video2" aria-label="Три ошибки в продвижении малого бизнеса"></button>
+          <button class="art video video-three" data-detail="video3" aria-label="Стратегия на 90 дней"></button>
+          <aside><h3>Также в блоге:</h3><ul><li><span aria-hidden="true">➤</span><a href="https://t.me/hobby_bizness">От хобби к бизнесу<br>@hobby_bizness ↗</a></li><li><span aria-hidden="true">♪</span><button class="plain" data-detail="instagram">Короткие разборы<br>и советы (Reels) ↗</button></li><li><span aria-hidden="true">▤</span><button class="plain" data-detail="articles">Статьи и заметки<br>в блоге ↗</button></li></ul></aside>
         </div>
-      </details>
-      <details class="folder" id="project-two">
-        <summary><span>Project Two</span></summary>
-        <div class="sheet">
-          <div class="cover cover-two" aria-hidden="true"><div class="ribbon"></div><div class="ribbon"></div><div class="ribbon"></div></div>
-          <div class="caption"><h2>Project Two</h2><p>Summarize your process and the decisions that shaped the work.</p></div>
-        </div>
-      </details>
-      <details class="folder" id="project-three">
-        <summary><span>Project Three</span></summary>
-        <div class="sheet">
-          <div class="cover cover-three" aria-hidden="true"><div class="steps"></div></div>
-          <div class="caption"><h2>Project Three</h2><p>Add the project materials and the results.</p></div>
-        </div>
-      </details>
-    </section>
-    <section class="profile" id="contact">
-      <h2>About</h2>
-      <p>Add a short bio and links to your work.</p>
-      <a href="#top">Back to top ↑</a>
-    </section>
+      </section>
+    </div>
   </main>
-  <dialog class="gallery" aria-labelledby="gallery-title">
-    <div class="gallery-bar">
-      <p class="gallery-index"></p>
-      <form method="dialog"><button class="gallery-close" type="submit">Close gallery <span aria-hidden="true">×</span></button></form>
+  <footer id="contacts">
+    <div class="wrap footer-inner">
+      <h2 class="art footer-title"><span class="sr-only">Открыт к новым проектам</span></h2>
+      <p>Ищу сильную команду и интересные задачи в маркетинге и продукте. Давайте обсудим!</p>
+      <a class="button" href="https://t.me/denshulyak">Связаться <span aria-hidden="true">↗</span></a>
+      <div class="socials"><a href="https://t.me/denshulyak" aria-label="Telegram">➤</a><button type="button" data-detail="linkedin" aria-label="LinkedIn">in</button><button type="button" data-detail="instagram" aria-label="Instagram">◎</button></div>
     </div>
-    <h2 id="gallery-title"></h2>
-    <div class="gallery-cover"></div>
-    <p class="gallery-description"></p>
-    <div class="gallery-nav">
-      <button type="button" class="gallery-prev">← Previous</button>
-      <button type="button" class="gallery-next">Next →</button>
-    </div>
-  </dialog>
-  <dialog class="contact-panel" id="contact-panel" aria-labelledby="contact-title">
-    <form method="dialog"><button class="close-contact" type="submit" aria-label="Close contact panel">×</button></form>
-    <h2 id="contact-title">Let’s talk.</h2>
-    <div class="contact-status"><span>Availability on request</span><time data-clock></time></div>
-    <p>Book an introductory call to discuss a project.</p>
-    <!-- Add the public booking URL to data-booking-url. -->
-    <a class="booking" data-booking-url="" hidden>Book an intro call ↗</a>
-    <span class="booking unavailable" aria-disabled="true">Book an intro call ↗</span>
-    <p class="booking-note">Booking link not configured.</p>
-    <!-- Add the public email address to data-contact-email. -->
-    <div class="contact-email" data-contact-email="" hidden>
-      <a></a><button type="button" class="copy-email">Copy email</button>
-      <span class="copy-status" role="status"></span>
-    </div>
-  </dialog>
+  </footer>
+  <dialog id="detail" aria-labelledby="detail-title"><form method="dialog"><button class="round" aria-label="Закрыть">×</button></form><h2 id="detail-title"></h2><p id="detail-copy"></p></dialog>
 </body>
 </html>
