@@ -1,55 +1,65 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Шаблон портфолио</title>
-  <link rel="stylesheet" href="style.css?v=folders1">
-  <script defer src="motion.js?v=folders1"></script>
+  <title>Portfolio template</title>
+  <link rel="stylesheet" href="style.css?v=folders2">
+  <script defer src="motion.js?v=folders2"></script>
 </head>
 <body>
   <header class="bar">
-    <a class="brand" href="#top">Имя Фамилия</a>
-    <a href="#work">Проекты</a>
-    <a class="contact-link" href="#contact">Контакты <span aria-hidden="true">↗</span></a>
+    <a class="brand" href="#top">Your Name</a>
+    <a class="work-link" href="#work">Selected work</a>
+    <span class="clock"><time data-clock data-zone="Europe/Helsinki">--:--</time> Helsinki</span>
+    <button class="contact-link" type="button" aria-haspopup="dialog">Contact <span aria-hidden="true">✦</span></button>
   </header>
   <main id="top">
     <section class="hero" aria-labelledby="headline">
-      <h1 id="headline">Делаю смысл.</h1>
+      <h1 id="headline">Make it matter.</h1>
       <div class="intro">
-        <a href="#work">Избранные работы <span aria-hidden="true">↓</span></a>
-        <p>Короткое вступление о вашей работе, подходе и проектах.</p>
+        <a href="#work">Selected work <span aria-hidden="true">↓</span></a>
+        <p>Introduce yourself, your approach, and the work you want people to see.</p>
       </div>
     </section>
-    <!-- Замените названия, обложки и тексты внутри папок своими материалами. -->
-    <section class="stack" id="work" aria-label="Избранные работы">
+    <!-- Replace the titles, covers, and case notes with your own work. -->
+    <section class="stack" id="work" aria-label="Selected work">
       <details class="folder" id="project-one">
-        <summary><span>Первый проект</span></summary>
+        <summary><span>Project One</span></summary>
         <div class="sheet">
           <div class="cover cover-one" aria-hidden="true"><div class="orb"></div><div class="orb small"></div></div>
-          <div class="caption"><h2>Первый проект</h2><p>Здесь появятся задача, ваша роль и результат проекта.</p></div>
+          <div class="caption"><h2>Project One</h2><p>Add the brief, your role, and the outcome.</p></div>
         </div>
       </details>
       <details class="folder" id="project-two">
-        <summary><span>Второй проект</span></summary>
+        <summary><span>Project Two</span></summary>
         <div class="sheet">
           <div class="cover cover-two" aria-hidden="true"><div class="ribbon"></div><div class="ribbon"></div><div class="ribbon"></div></div>
-          <div class="caption"><h2>Второй проект</h2><p>Добавьте краткое описание процесса и подхода.</p></div>
+          <div class="caption"><h2>Project Two</h2><p>Summarize your process and the decisions that shaped the work.</p></div>
         </div>
       </details>
       <details class="folder" id="project-three">
-        <summary><span>Третий проект</span></summary>
+        <summary><span>Project Three</span></summary>
         <div class="sheet">
           <div class="cover cover-three" aria-hidden="true"><div class="steps"></div></div>
-          <div class="caption"><h2>Третий проект</h2><p>Добавьте материалы проекта и итоговые показатели.</p></div>
+          <div class="caption"><h2>Project Three</h2><p>Add the project materials and the results.</p></div>
         </div>
       </details>
     </section>
     <section class="profile" id="contact">
-      <h2>Обо мне и контакты</h2>
-      <p>Здесь можно добавить короткую биографию и ссылки для связи.</p>
-      <a href="#top">Наверх ↑</a>
+      <h2>About</h2>
+      <p>Add a short bio and links to your work.</p>
+      <a href="#top">Back to top ↑</a>
     </section>
   </main>
+  <dialog class="contact-panel" id="contact-panel" aria-labelledby="contact-title">
+    <form method="dialog"><button class="close-contact" type="submit" aria-label="Close contact panel">×</button></form>
+    <h2 id="contact-title">Let’s talk.</h2>
+    <p>Book an introductory call to discuss a project.</p>
+    <!-- Add the public booking URL to data-booking-url. -->
+    <a class="booking" data-booking-url="" hidden>Book an intro call ↗</a>
+    <span class="booking unavailable" aria-disabled="true">Book an intro call ↗</span>
+    <p class="booking-note">Booking link not configured.</p>
+  </dialog>
 </body>
 </html>

@@ -3,3 +3,5 @@
 [Открыть на GitHub Pages](https://denshulyak.github.io/portfolio/)
 
 В `index.html` находятся заголовок, вступление, три папки проектов и контактный раздел. Каждый проект — отдельный блок `<details>`. Его можно дублировать и наполнить своими материалами. Цвет, типографика, CSS-обложки и движение заголовка настроены в `style.css`, раскрытие папок — в `motion.js`.
+
+The contact panel opens from the header. Add your scheduling URL to `data-booking-url` in `index.html`. Change `data-zone` and the adjacent city label to update the clock.
