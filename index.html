@@ -5,15 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Денис Шуляк — маркетинг, стратегия и рост.">
   <title>Денис Шуляк — маркетолог</title>
-  <link rel="stylesheet" href="style.css?v=portfolio2026">
-  <script src="motion.js?v=portfolio2026" defer></script>
+  <link rel="stylesheet" href="style.css?v=contacts2">
+  <script src="motion.js?v=contacts2" defer></script>
 </head>
 <body>
   <header class="top wrap">
     <a class="wordmark underline" href="#top">Денис Шуляк</a>
-    <span class="tagline">Маркетинг · Стратегия · Рост</span>
     <nav aria-label="Навигация"><a href="#about">Обо мне</a><a href="#experience">Опыт</a><a href="#cases">Кейсы</a><a href="#reviews">Отзывы</a><a href="#blog">Блог</a><a href="#contacts">Контакты</a></nav>
-    <button class="button resume" type="button">Скачать резюме <span aria-hidden="true">↓</span></button>
+    <div class="top-actions">
+      <button class="button resume" type="button">Скачать резюме <span aria-hidden="true">↓</span></button>
+      <button class="button meeting" type="button" data-detail="meeting" aria-haspopup="dialog">Запланировать встречу</button>
+    </div>
   </header>
   <main class="wrap" id="top">
     <section class="hero" aria-labelledby="name">
@@ -36,9 +38,9 @@
     <div class="overview">
       <section id="about">
         <h2 class="art about-label"><span class="sr-only">Обо мне</span></h2>
-        <p>Маркетолог и руководитель проектов с 7-летним опытом. Строю маркетинг системно: от стратегии и аналитики до запуска и управления командой. Работаю на стыке маркетинга, продукта и бизнеса — с фокусом на результат.</p>
-        <ul class="facts"><li><span aria-hidden="true">♧</span> Санкт-Петербург</li><li><span aria-hidden="true">▱</span> Формат работы: удалённо</li><li><span aria-hidden="true">◎</span> Открыт к проектам и full-time</li></ul>
-        <button class="button" type="button" data-detail="about">Подробнее обо мне <span aria-hidden="true">→</span></button>
+        <p>Маркетолог и руководитель проектов с 7-летним опытом.</p>
+        <p>Строю маркетинг системно: от стратегии и аналитики до запуска и управления командой. Работаю на стыке маркетинга, продукта и бизнеса — с фокусом на результат.</p>
+        <ul class="facts"><li><span aria-hidden="true">♧</span> Санкт-Петербург</li><li><span aria-hidden="true">▱</span> Формат работы: удалённо / офис</li><li><span aria-hidden="true">◎</span> Full-time</li></ul>
       </section>
       <section id="experience">
         <h2>Опыт и экспертиза</h2>
@@ -79,8 +81,11 @@
     <div class="wrap footer-inner">
       <h2 class="art footer-title"><span class="sr-only">Открыт к новым проектам</span></h2>
       <p>Ищу сильную команду и интересные задачи в маркетинге и продукте. Давайте обсудим!</p>
-      <a class="button" href="https://t.me/denshulyak">Связаться <span aria-hidden="true">↗</span></a>
-      <div class="socials"><a href="https://t.me/denshulyak" aria-label="Telegram">➤</a><button type="button" data-detail="linkedin" aria-label="LinkedIn">in</button><button type="button" data-detail="instagram" aria-label="Instagram">◎</button></div>
+      <a class="button" href="https://t.me/denshulyak">Написать в ТГ <span aria-hidden="true">↗</span></a>
+      <address class="footer-contacts">
+        <a href="tel:+79112879213">+7 (911) 287-92-13</a>
+        <a href="mailto:denshulyak@yandex.ru">denshulyak@yandex.ru</a>
+      </address>
     </div>
   </footer>
   <dialog id="detail" aria-labelledby="detail-title"><form method="dialog"><button class="round" aria-label="Закрыть">×</button></form><h2 id="detail-title"></h2><p id="detail-copy"></p></dialog>

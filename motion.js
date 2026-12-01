@@ -1,5 +1,5 @@
 const details = {
-  about: ['Обо мне', 'Маркетолог и руководитель проектов. Развиваю команды, отвечаю за digital-каналы, выстраиваю процессы и сквозную аналитику.'],
+  meeting: ['Запланировать встречу', 'Онлайн-запись пока не подключена. Чтобы договориться о времени, напишите в Telegram.'],
   cases: ['Кейсы', 'Выберите один из трёх кейсов на странице: фитнес-сеть, SaaS / Telecom или K8X.'],
   gym: ['Фитнес-сеть', 'Снизили CPL/CPO, наладили процессы и контроль качества кампаний. CR в продажу превысил 40%.'],
   saas: ['SaaS / Telecom', 'Разработка стратегии, медиаплана и воронки по каналам. Рост бюджета в четыре раза.'],
@@ -18,6 +18,14 @@ document.querySelectorAll('[data-detail]').forEach(button => {
     const [title, body] = details[button.dataset.detail];
     dialog.querySelector('#detail-title').textContent = title;
     dialog.querySelector('#detail-copy').textContent = body;
+    const copy = dialog.querySelector('#detail-copy');
+    if (button.dataset.detail === 'meeting') {
+      const link = document.createElement('a');
+      link.href = document.querySelector('#contacts .button').href;
+      link.textContent = 'Написать в ТГ ↗';
+      link.className = 'button meeting-contact';
+      copy.append(document.createElement('br'), link);
+    }
     dialog.showModal();
   });
 });
