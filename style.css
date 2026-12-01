@@ -20,8 +20,8 @@ dialog{background:var(--paper);color:var(--ink);border:1px solid #e3dbcd;border-
 
 .top-actions { display: flex; gap: .55rem; margin-left: auto; }
 .top-actions .button { margin: 0; padding: .66em .9em; font-size: .73rem; }
-.top-actions .meeting { border: 1px solid #d5ab16; background: transparent; }
-.top-actions .meeting:hover { background: #fff0b0; }
+.top-actions .resume { border: 1px solid #ded9ce; background: #fff; }
+.top-actions .resume:hover { background: #f2eee5; }
 #about > p { line-height: 1.38; }
 #about > p + p { margin-top: .65em; }
 #about .facts { margin: .85em 0 0; padding-top: .65em; border-top: 1px solid #ded9ce; gap: .38em; }
