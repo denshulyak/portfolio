@@ -9,7 +9,6 @@ const details = {
   video3: ['Стратегия на 90 дней', 'Ссылка на ролик пока не добавлена.'],
   instagram: ['Instagram', 'Ссылка на профиль пока не добавлена.'],
   linkedin: ['LinkedIn', 'Ссылка на профиль пока не добавлена.'],
-  articles: ['Статьи и заметки', 'Ссылки на публикации пока не добавлены.']
 };
 
 const dialog = document.querySelector('#detail');
@@ -30,14 +29,12 @@ document.querySelectorAll('[data-detail]').forEach(button => {
   });
 });
 
-document.querySelector('.resume').addEventListener('click', () => {
-  const profile = document.querySelector('#about > p').textContent;
-  const experience = [...document.querySelectorAll('.skills article div')].map(entry => entry.innerText);
-  const resume = ['Денис Шуляк — маркетолог', profile, ...experience, 'Telegram: https://t.me/denshulyak'].join('\n\n');
-  const url = URL.createObjectURL(new Blob([resume], { type: 'text/plain;charset=utf-8' }));
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = 'denis-shulyak-resume.txt';
-  link.click();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
+const reviews = Array.from(document.querySelectorAll('.review-slides .review'));
+let reviewIndex = 0;
+document.querySelectorAll('.review-nav button').forEach((button, index) => {
+  button.addEventListener('click', () => {
+    reviews[reviewIndex].hidden = true;
+    reviewIndex = (reviewIndex + (index === 0 ? -1 : 1) + reviews.length) % reviews.length;
+    reviews[reviewIndex].hidden = false;
+  });
 });
