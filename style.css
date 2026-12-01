@@ -28,7 +28,12 @@ dialog{background:var(--paper);color:var(--ink);border:1px solid #e3dbcd;border-
 .footer-inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) auto auto; }
 .footer-contacts { display: grid; gap: .4em; font-size: .85rem; font-style: normal; }
 .footer-contacts a { width: fit-content; }
-.meeting-contact { margin-top: .8em; }
+#booking { width: min(94vw, 1024px); padding: clamp(10px, 2vw, 22px); }
+.booking-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.booking-header h2 { margin: 0; font-size: clamp(1.15rem, 3vw, 1.65rem); }
+.booking-header .round { margin: 0; }
+#booking iframe { display: block; width: 100%; height: min(68dvh, 640px); border: 0; border-radius: 12px; background: white; }
+.booking-external { display: inline-block; margin-top: 10px; font-size: .85rem; text-decoration: underline; }
 @media (max-width: 720px) {
   .top { flex-wrap: wrap; }
   .top nav { order: 3; flex: 0 0 100%; justify-content: space-between; gap: 5px; }

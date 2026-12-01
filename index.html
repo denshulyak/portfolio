@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Денис Шуляк — маркетинг, стратегия и рост.">
   <title>Денис Шуляк — маркетолог</title>
-  <link rel="stylesheet" href="style.css?v=client-brands">
-  <script src="motion.js?v=reviews4" defer></script>
+  <link rel="stylesheet" href="style.css?v=booking1">
+  <script src="motion.js?v=booking1" defer></script>
 </head>
 <body>
   <header class="top wrap">
     <a class="wordmark underline" href="#top">Денис Шуляк</a>
     <nav aria-label="Навигация"><a href="#about">Обо мне</a><a href="#experience">Опыт</a><a href="#cases">Кейсы</a><a href="#reviews">Отзывы</a><a href="#blog">Блог</a><a href="#contacts">Контакты</a></nav>
     <div class="top-actions">
-      <button class="button meeting" type="button" data-detail="meeting" aria-haspopup="dialog">Запланировать встречу</button>
+      <a class="button meeting" id="open-booking" href="https://cal.mymeet.ai/denshulyak/meet" aria-haspopup="dialog">Запланировать встречу</a>
     </div>
   </header>
   <main class="wrap" id="top">
@@ -102,6 +102,14 @@
       </address>
     </div>
   </footer>
+  <dialog id="booking" aria-labelledby="booking-title">
+    <div class="booking-header">
+      <h2 id="booking-title">Запланировать встречу</h2>
+      <form method="dialog"><button class="round" aria-label="Закрыть календарь">×</button></form>
+    </div>
+    <iframe title="Календарь записи Mymeet.ai"></iframe>
+    <a class="booking-external" href="https://cal.mymeet.ai/denshulyak/meet" target="_blank" rel="noopener">Открыть календарь в новой вкладке ↗</a>
+  </dialog>
   <dialog id="detail" aria-labelledby="detail-title"><form method="dialog"><button class="round" aria-label="Закрыть">×</button></form><h2 id="detail-title"></h2><p id="detail-copy"></p></dialog>
 </body>
 </html>

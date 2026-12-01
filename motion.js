@@ -1,5 +1,4 @@
 const details = {
-  meeting: ['Запланировать встречу', 'Онлайн-запись пока не подключена. Чтобы договориться о времени, напишите в Telegram.'],
   cases: ['Кейсы', 'Выберите один из трёх кейсов на странице: фитнес-сеть, SaaS / Telecom или K8X.'],
   gym: ['Фитнес-сеть', 'Снизили CPL/CPO, наладили процессы и контроль качества кампаний. CR в продажу превысил 40%.'],
   saas: ['SaaS / Telecom', 'Разработка стратегии, медиаплана и воронки по каналам. Рост бюджета в четыре раза.'],
@@ -17,16 +16,18 @@ document.querySelectorAll('[data-detail]').forEach(button => {
     const [title, body] = details[button.dataset.detail];
     dialog.querySelector('#detail-title').textContent = title;
     dialog.querySelector('#detail-copy').textContent = body;
-    const copy = dialog.querySelector('#detail-copy');
-    if (button.dataset.detail === 'meeting') {
-      const link = document.createElement('a');
-      link.href = document.querySelector('#contacts .button').href;
-      link.textContent = 'Написать в ТГ ↗';
-      link.className = 'button meeting-contact';
-      copy.append(document.createElement('br'), link);
-    }
     dialog.showModal();
   });
+});
+
+const booking = document.querySelector('#booking');
+const bookingLink = document.querySelector('#open-booking');
+const bookingFrame = booking.querySelector('iframe');
+bookingLink.addEventListener('click', event => {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !booking.showModal) return;
+  event.preventDefault();
+  if (!bookingFrame.hasAttribute('src')) bookingFrame.src = bookingLink.href;
+  booking.showModal();
 });
 
 const reviews = Array.from(document.querySelectorAll('.review-slides .review'));
