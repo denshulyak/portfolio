@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Денис Шуляк — маркетинг, стратегия и рост.">
   <title>Денис Шуляк — маркетолог</title>
-  <link rel="stylesheet" href="style.css?v=mobile-layout">
-  <script src="motion.js?v=kinescope" defer></script>
+  <link rel="stylesheet" href="style.css?v=cases">
+  <script src="motion.js?v=cases" defer></script>
 </head>
 <body>
   <header class="top wrap">
@@ -65,11 +65,38 @@
       </ul>
     </section>
     <section id="cases">
-      <div class="section-head"><h2 class="underline">Кейсы</h2><button class="plain" data-detail="cases">Все кейсы ↗</button></div>
+      <div class="section-head"><h2 class="underline">Кейсы</h2><a href="cases/">Все кейсы ↗</a></div>
       <div class="case-grid">
-        <article class="card"><div class="art case-photo photo-gym" role="img" aria-label="Интерьер фитнес-клуба"></div><div class="card-copy"><h3>CR в продажу &gt; 40%</h3><p>Снизили CPL/CPO, наладили процессы и контроль качества кампаний.</p><button class="round" data-detail="gym" aria-label="Открыть кейс фитнес-сети">→</button></div></article>
-        <article class="card"><div class="art case-photo photo-sim" role="img" aria-label="SaaS и Telecom"></div><div class="card-copy"><h3>Рост бюджета ×4</h3><p>Разработка стратегии, медиаплана и воронки по каналам.</p><button class="round" data-detail="saas" aria-label="Открыть кейс SaaS и Telecom">→</button></div></article>
-        <article class="card"><div class="art case-photo photo-mining" role="img" aria-label="Майнинг-пул K8X"></div><div class="card-copy"><h3>Запуск и развитие маркетинга</h3><p>Стратегия, контент, PR, подрядчики, аналитика и рост узнаваемости.</p><button class="round" data-detail="mining" aria-label="Открыть кейс K8X">→</button></div></article>
+        <article class="card">
+          <a class="case-card-link" href="cases/#airlines" data-case="airlines" aria-haspopup="dialog">
+            <img class="case-photo case-cover" src="https://images.pexels.com/photos/38876595/pexels-photo-38876595.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="" loading="lazy" width="900" height="600">
+            <div class="card-copy">
+              <h3>Авиалинии</h3>
+              <p>Единая аналитика для нескольких сайтов и отслеживание источников заказов</p>
+              <span class="round" aria-hidden="true">→</span>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a class="case-card-link" href="cases/#windows" data-case="windows" aria-haspopup="dialog">
+            <img class="case-photo case-cover" src="https://images.pexels.com/photos/20130628/pexels-photo-20130628.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="" loading="lazy" width="900" height="600">
+            <div class="card-copy">
+              <h3>Окна Петербурга</h3>
+              <p>Около 1 млн ₽ экономии за полгода и рост охвата в SMM на 298%</p>
+              <span class="round" aria-hidden="true">→</span>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a class="case-card-link" href="cases/#haunds" data-case="haunds" aria-haspopup="dialog">
+            <div class="art case-photo photo-gym" aria-hidden="true"></div>
+            <div class="card-copy">
+              <h3>Haunds — рекламное агентство</h3>
+              <p>Управление рекламой 160 фитнес-клубов и сокращение времени базовой задачи с 8 до 3 часов</p>
+              <span class="round" aria-hidden="true">→</span>
+            </div>
+          </a>
+        </article>
       </div>
     </section>
     <div class="editorial">
@@ -111,6 +138,25 @@
     <iframe title="Календарь записи Mymeet.ai"></iframe>
     <a class="booking-external" href="https://cal.mymeet.ai/denshulyak/meet" target="_blank" rel="noopener">Открыть календарь в новой вкладке ↗</a>
   </dialog>
-  <dialog id="detail" aria-labelledby="detail-title"><form method="dialog"><button class="round" aria-label="Закрыть">×</button></form><h2 id="detail-title"></h2><p id="detail-copy"></p></dialog>
+  <dialog id="case-dialog" aria-labelledby="case-title">
+    <form method="dialog" class="case-close"><button class="round" aria-label="Закрыть кейс">×</button></form>
+    <div class="case-dialog-content"></div>
+  </dialog>
+  <template id="case-airlines"><h2>Авиалинии</h2><div class="case-text"><h3>Задача</h3>
+<p>Аналитика нескольких сайтов настроена некорректно. Нет междоменного отслеживания, нет понимания с каких каналов идёт трафик и заказы по первому клику.</p>
+<h3>Результат</h3>
+<p>Чтобы бы ускорить работу с посадками создал GTM, настроил междоменное отслеживание и единый счетчик.</p>
+<p>Включил автоматическое связывание доменов (allowLinker).</p>
+<p>Исключены реферальные переходы и проверил, что файлы cookie передаются корректно.</p>
+<p>Добавлены в фильтры платежные системы.</p></div></template>
+  <template id="case-windows"><h2>Окна Петербурга</h2><div class="case-text"><h3>Задача</h3>
+<p>Оптимизировать текущие digital каналы, снизить ДРР и увеличить количество заказов относительно прошлого года. Запустить новые источники трафика. Увеличить знание бренда через запуск SMM стратегии.</p>
+<h3>Результат</h3>
+<ul><li>Сэкономил компании ~1 000 000 рублей маркетингового бюджета за 6 месяцев, сохранив стабильную рентабельность проекта.</li><li>Повысил конверсию (CR) сайта на 1,2% и увеличил чистую прибыль ресурса на 5% за счет внедрения дополнительного канала коммуникации.</li><li>Разработал и внедрил инфраструктуру отдела маркетинга, сформировал систему KPI для 10+ подрядчиков и сотрудников.</li><li>Запустил SMM-отдел с нуля и разработал маркетинговую стратегию, увеличив охват аккаунта на 298%.</li><li>Настроил управление digital-каналами: контекстная реклама, таргетированная реклама, SEO, SMM, email-маркетинг и контент-маркетинг.</li><li>Автоматизировал маркетинговые процессы и внедрил новые digital-инструменты, повысив эффективность отдела.</li></ul></div></template>
+  <template id="case-haunds"><h2>Haunds — рекламное агентство</h2><div class="case-text"><h3>Задача</h3>
+<p>Оптимизировать текущие процессы и выстроить новые для эффективного сопровождения performance направления для ключевого клиента. Расширение команды таргета и контекста.</p>
+<h3>Результат</h3>
+<ul><li>Выстроил систему управления маркетинговым проектом федеральной сети из 160 фитнес-клубов: внедрил ведение бэклога и задач в YouGile, недельные спринты, приоритизацию, назначение ответственных и контроль сроков. Повысил прозрачность загрузки команды и статусов выполнения задач.</li><li>Сформировал с нуля команду контекстологов и таргетологов: организовал подбор, адаптацию, распределение зон ответственности и контроль качества работы специалистов.</li><li>Разработал и внедрил четырёхуровневую систему грейдов и развития команды. Слабые зоны специалистов устранялись за 2–4 недели, а время выполнения базовой задачи сократилось с 8 до 3 часов — в 2,7 раза.</li><li>Внедрил систему контроля рекламных кампаний по 160 клубам: разработал чек-листы, регламенты и механизм независимой проверки. Исключил случаи пропущенных кампаний с высоким CPL и рекламных кампаний без расхода бюджета.</li><li>Сформировал требования и организовал доработку аналитической системы в Power BI: добавил зоны контроля CPL, расхода бюджета и статусов рекламных кампаний. Это позволило раньше выявлять отклонения и предотвращать неэффективное расходование рекламного бюджета.</li><li>Автоматизировал сбор и проверку данных с помощью Power BI и Google Sheets, сократив объём ручного контроля и ускорив подготовку регулярной отчётности по проекту.</li><li>Внедрил AI-агента на базе OpenCode и DeepSeek для анализа рекламных кампаний и выполнения повторяющихся задач. Автоматизация позволила экономить команде около 3 часов в неделю.</li><li>Организовал регулярную коммуникацию со стейкхолдерами: проводил статусные встречи, фиксировал договорённости в Notion, визуализировал процессы в YouGile или отражал на диаграмме Ганта и готовил отчётность по результатам спринтов, рискам и проблемным зонам проекта.</li></ul>
+<p>Инструменты и методы: YouGile, Notion, Power BI, Google Sheets, Google Docs, ChatGPT, OpenCode, Agile, Kanban, спринт-планирование, управление бэклогом, декомпозиция задач, приоритизация, управление рисками и стейкхолдерами.</p></div></template>
 </body>
 </html>

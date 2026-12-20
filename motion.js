@@ -1,18 +1,15 @@
-const details = {
-  cases: ['Кейсы', 'Выберите один из трёх кейсов на странице: фитнес-сеть, SaaS / Telecom или K8X.'],
-  gym: ['Фитнес-сеть', 'Снизили CPL/CPO, наладили процессы и контроль качества кампаний. CR в продажу превысил 40%.'],
-  saas: ['SaaS / Telecom', 'Разработка стратегии, медиаплана и воронки по каналам. Рост бюджета в четыре раза.'],
-  mining: ['Майнинг-пул K8X', 'Запуск и развитие маркетинга: стратегия, контент, PR, подрядчики, аналитика и рост узнаваемости.'],
-  linkedin: ['LinkedIn', 'Ссылка на профиль пока не добавлена.'],
-};
+const caseDialog = document.querySelector('#case-dialog');
+document.querySelectorAll('[data-case]').forEach(link => {
+  link.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !caseDialog?.showModal) return;
 
-const dialog = document.querySelector('#detail');
-document.querySelectorAll('[data-detail]').forEach(button => {
-  button.addEventListener('click', () => {
-    const [title, body] = details[button.dataset.detail];
-    dialog.querySelector('#detail-title').textContent = title;
-    dialog.querySelector('#detail-copy').textContent = body;
-    dialog.showModal();
+    const template = document.getElementById(`case-${link.dataset.case}`);
+    const content = template.content.cloneNode(true);
+    content.querySelector('h2').id = 'case-title';
+    caseDialog.querySelector('.case-dialog-content').replaceChildren(content);
+    event.preventDefault();
+    caseDialog.showModal();
+    caseDialog.scrollTop = 0;
   });
 });
 
