@@ -101,3 +101,8 @@ dialog{background:var(--paper);color:var(--ink);border:1px solid #e3dbcd;border-
 .case-index a { display: block; padding: .5em .75em; border: 1px solid #d4cdc0; border-radius: 100px; }
 .case-entry { background: var(--warm); border-radius: 16px; padding: clamp(16px, 3vw, 32px); margin-block: 1em; scroll-margin-top: 1em; }
 .case-summary { font-weight: 700; margin-top: .5em; }
+
+.case-screenshots { display: grid; gap: 1em; margin-top: 1.2em; }
+.case-screenshots a { display: block; }
+.case-screenshots img { display: block; width: 100%; height: auto; border: 1px solid #e8e3d9; border-radius: 8px; }
+.case-screenshots figcaption { margin-top: .35em; font-size: .85rem; }
